@@ -20,7 +20,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Install test dependencies
-        run: pip install trimesh pytest pyyaml
+        run: pip install -r requirements-dev.txt
 
       - name: Validate manifests
         run: |
