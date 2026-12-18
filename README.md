@@ -24,7 +24,7 @@ Verify:
 
 ```bash
 hermes plugins list
-hermes plugins validate mkokes/hermes-stl-cad
+hermes plugins show stl-cad
 ```
 
 Uninstall:

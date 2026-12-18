@@ -97,7 +97,7 @@ sources.
 - **Verify the numbers you were asked for, not just the shape**: measure the bbox and each hole
   diameter against the request; `$fn` low enough makes a "5 mm hole" print 4.6 mm.
 - **FDM design rules live in the MCP's `reference` tool when it is loaded** (fastener sizes,
-  clearance, bearings) or `references/tooling-options.md` otherwise. Defaults: min wall
+  clearance, bearings) or `references/fdm-rules.md` otherwise. Defaults: min wall
   ~0.8–1.2 mm, hole clearance +0.2–0.4 mm (M3 ≈ 3.4 mm), overhangs under 45°, one part per
   file.
 - Keep the `.scad` / `.py` in the repo next to the STL; the source is the editable artifact.
