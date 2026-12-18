@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "stl-cad",
+  "version": "0.1.0",
+  "description": "Chat prompt to 3D-printable STL via OpenSCAD, an openscad MCP server and a design-rules skill.",
+  "author": {
+    "name": "Marty",
+    "url": "https://github.com/mkokes"
+  },
+  "homepage": "https://github.com/mkokes/hermes-stl-cad",
+  "repository": "https://github.com/mkokes/hermes-stl-cad",
+  "license": "MIT",
+  "keywords": [
+    "stl",
+    "3d-printing",
+    "cad",
+    "openscad",
+    "mcp",
+    "3mf"
+  ]
+}

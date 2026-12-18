@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "openscad": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "openscad-mcp"
+      ],
+      "env": {
+        "OPENSCAD_PATH": "${OPENSCAD_PATH}",
+        "MCP_TEMP_DIR": "${MCP_TEMP_DIR}"
+      }
+    }
+  }
+}
